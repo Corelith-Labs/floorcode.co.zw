@@ -1,26 +1,330 @@
 @import "tailwindcss";
 
+/* ---------------------------------------------------------------------------
+   FloorCode Zimbabwe brand system.
+
+   The brand kit specifies exactly four colours: #FFFFFF, #FF3131, #C7C7C7 and
+   #000000. The ramps below are derived from those anchors — brand red sits at
+   red-500, brand silver at neutral-300, and the two extremes cap the neutral
+   scale. Nothing outside these ramps is used for marketing surfaces.
+--------------------------------------------------------------------------- */
+
+@theme {
+  --color-red-50: #fff1f1;
+  --color-red-100: #ffe1e1;
+  --color-red-200: #ffc7c7;
+  --color-red-300: #ff9e9e;
+  --color-red-400: #ff6b6b;
+  --color-red-500: #ff3131; /* brand */
+  --color-red-600: #ed1414;
+  --color-red-700: #c80f0f;
+  --color-red-800: #a51212;
+  --color-red-900: #881616;
+  --color-red-950: #4b0505;
+
+  --color-neutral-0: #ffffff; /* brand */
+  --color-neutral-50: #f8f8f8;
+  --color-neutral-100: #f0f0f0;
+  --color-neutral-200: #dedede;
+  --color-neutral-300: #c7c7c7; /* brand */
+  --color-neutral-400: #a6a6a6;
+  --color-neutral-500: #808080;
+  --color-neutral-600: #5e5e5e;
+  --color-neutral-700: #424242;
+  --color-neutral-800: #292929;
+  --color-neutral-900: #171717;
+  --color-neutral-950: #0b0b0b;
+  --color-neutral-1000: #000000; /* brand */
+
+  --color-whatsapp: #25d366;
+  --color-success: #1b9e5a;
+
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-inverse: var(--surface-inverse);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-ink-muted: var(--text-muted);
+  --color-ink-inverse: var(--text-inverse);
+  --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
+  --color-accent-fill: var(--accent-fill);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+
+  --font-display: var(--font-questrial), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jost), "Century Gothic", ui-sans-serif, system-ui,
+    sans-serif;
+
+  --text-display-1: clamp(2.75rem, 1.2rem + 6.2vw, 5.5rem);
+  --text-display-2: clamp(2.25rem, 1.2rem + 4.2vw, 4rem);
+  --text-display-3: clamp(1.875rem, 1.25rem + 2.6vw, 3rem);
+  --text-display-4: clamp(1.5rem, 1.15rem + 1.5vw, 2.125rem);
+
+  --ease-brand: cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+/* The site is light-mode only by design — no `prefers-color-scheme` override.
+   `color-scheme: light` also keeps native controls (selects, scrollbars, date
+   pickers) light for visitors whose OS is set to dark. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --surface: #ffffff;
+  --surface-muted: #f8f8f8;
+  --surface-raised: #ffffff;
+  --surface-inverse: #000000;
+  --border: #dedede;
+  --border-strong: #c7c7c7;
+  --text: #0b0b0b;
+  --text-muted: #5e5e5e;
+  --text-inverse: #ffffff;
+  --accent: #ff3131;
+  /* Brand red #FF3131 is only 3.7:1 against white and against white text, so
+     it can't legally carry small copy or a button label. Two derived tones
+     from the same ramp do that work at AA while still reading as brand red;
+     #FF3131 itself stays on rules, icons, borders and display numerals, where
+     the 3:1 non-text threshold applies. */
+  --accent-text: #d81212; /* 5.2:1 on white */
+  --accent-fill: #d81212; /* 5.2:1 against white labels */
+  --accent-hover: #b60d0d;
+  --accent-soft: #fff1f1;
+  --on-accent: #ffffff;
+  --ring: #ff3131;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px rgb(0 0 0 / 0.18);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  * {
+    border-color: var(--border);
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--surface);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background: #ff3131;
+    color: #fff;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ---------------------------------------------------------------------------
+   Mat designer studio.
+
+   The studio renders a physical object, so it needs a couple of textures and
+   native-control styles that the marketing pages never use.
+--------------------------------------------------------------------------- */
+
+/* Carpet pile, as fractal noise — cheap, seamless and resolution-independent. */
+.carpet-texture {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0.22'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+}
+
+/* Workspace backdrop, so the mat reads as an object on a surface. */
+.dot-grid {
+  background-color: var(--surface-muted);
+  background-image: radial-gradient(circle, var(--border-strong) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 3px;
+  border-radius: 9999px;
+  background: var(--border-strong);
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #fff;
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  border-color: var(--accent);
+  transform: scale(1.1);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #fff;
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+  cursor: pointer;
+}
+
+input[type="color"] {
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: 1px solid var(--border-strong);
+}
+
+@layer components {
+  /* The brand's tagline lockup: uppercase, widely tracked. */
+  .tagline {
+    text-transform: uppercase;
+    letter-spacing: 0.28em;
+    font-weight: 400;
+  }
+
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--accent-text);
+  }
+
+  /* Inline accent links: small text, so they use the AA-safe tone. */
+  .link-accent {
+    color: var(--accent-text);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.2s;
+  }
+
+  .link-accent:hover {
+    color: var(--accent);
+  }
+
+  .container-page {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+    max-width: 80rem;
+  }
+
+  @media (min-width: 640px) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+
+  .prose-brand :where(p, ul, ol) {
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+  }
+
+  .prose-brand :where(h2) {
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.75rem;
+  }
+
+  .prose-brand :where(h3) {
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+  }
+
+  .prose-brand :where(ul) {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .prose-brand :where(ul > li) {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .prose-brand :where(ul > li)::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.7em;
+    width: 0.5rem;
+    height: 2px;
+    background: var(--accent);
+  }
+}
+
+/* Deliberately unlayered so it beats Tailwind's `utilities` layer, which sorts
+   after `components`. On the black inverse bands the deeper accent tone loses
+   contrast, so full-strength brand red is the accessible choice there. */
+[data-tone="inverse"] .eyebrow,
+[data-tone="inverse"] .link-accent,
+[data-tone="inverse"] .text-accent-text,
+[data-tone="inverse"] .hover\:text-accent-text:hover {
+  color: var(--accent);
+}
+
+/* …but an inverse section can host a light panel (the quote and vendor forms
+   sit on `bg-surface`). Inside those, revert to the light-surface tone. */
+[data-tone="inverse"] .bg-surface .eyebrow,
+[data-tone="inverse"] .bg-surface .link-accent,
+[data-tone="inverse"] .bg-surface .text-accent-text {
+  color: var(--accent-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

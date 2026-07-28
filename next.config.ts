@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: {
+    serverActions: {
+      // The mat builder posts a JPEG of the design alongside the quote request.
+      bodySizeLimit: "6mb",
+    },
+  },
 };
 
 export default nextConfig;

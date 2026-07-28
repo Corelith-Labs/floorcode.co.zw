@@ -21,7 +21,7 @@ export function FloatingActions() {
         label="Floating WhatsApp button"
         aria-label="Chat with us on WhatsApp"
         unstyled
-        className="group fixed bottom-20 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-neutral-1000 shadow-lg transition-transform duration-200 hover:scale-110 sm:bottom-6 sm:right-6"
+        className="group fixed bottom-20 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-neutral-1000 shadow-lg transition-transform duration-200 hover:scale-110 lg:bottom-6 lg:right-6"
       >
         <span className="pointer-events-none absolute right-full mr-3 hidden whitespace-nowrap bg-neutral-1000 px-3 py-1.5 text-xs text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100 lg:block">
           Chat with Us on WhatsApp
@@ -37,7 +37,9 @@ export function FloatingActions() {
         </svg>
       </WhatsAppLink>
 
-      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-border bg-surface sm:hidden">
+      {/* Shown wherever the header's Get a Quote button isn't — i.e. below `lg`,
+          the same range in which the nav collapses to the hamburger. */}
+      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-border bg-surface lg:hidden">
         <a
           href={site.phone.mobileHref}
           className="flex h-14 items-center justify-center gap-2 text-sm font-medium text-ink"
@@ -60,7 +62,8 @@ export function FloatingActions() {
           Get a Quote
         </Link>
       </div>
-      <div className="h-14 sm:hidden" aria-hidden />
+      {/* Spacer so the fixed bar never covers the end of the page. */}
+      <div className="h-14 lg:hidden" aria-hidden />
     </>
   );
 }

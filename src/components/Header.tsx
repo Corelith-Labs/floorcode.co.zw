@@ -163,12 +163,18 @@ export function Header() {
           >
             {site.phone.landline}
           </a>
-          <Link
-            href="/quote"
-            className={`${buttonClass("primary", "sm")} hidden sm:inline-flex`}
-          >
-            Get a Quote
-          </Link>
+          {/* Desktop only — below `lg` the fixed Call / Get a Quote bar at the
+              bottom of the viewport covers this, so repeating it beside the
+              hamburger is redundant.
+
+              The visibility lives on this wrapper, not on the link: `buttonClass`
+              already sets `inline-flex`, and Tailwind emits `.inline-flex` after
+              `.hidden`, so a `hidden` on the link itself would silently lose. */}
+          <span className="hidden lg:block">
+            <Link href="/quote" className={buttonClass("primary", "sm")}>
+              Get a Quote
+            </Link>
+          </span>
           <button
             type="button"
             onClick={() => setMobileOpen((v) => !v)}

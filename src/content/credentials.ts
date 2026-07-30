@@ -8,7 +8,7 @@ export type Award = {
   title: string;
   awardedBy: string;
   year: string;
-  description: string;
+  description?: string;
 };
 
 export type Certification = {
@@ -34,36 +34,47 @@ export const awards: Award[] = [
     description:
       "Recognised as Zimbabwe's leading flooring company for quality of delivery, technical standards and client outcomes across more than 102 completed projects.",
   },
+  {
+    title: "Master in Providing Full Suite of Floor and Surface Solutions ",
+    awardedBy: "National Excellence Hall of Fame",
+    year: "2025",
+  },
+  {
+    title: "Excellence in Quality Epoxy Flooring Solutions",
+    awardedBy: "Honourable Cabinet Summit Awards",
+    year: "2025",
+  },
+
 ];
 
 export const certifications: Certification[] = [
   {
     name: "FIDIC",
-    issuer: "International Federation of Consulting Engineers",
+    issuer: "International Federation of Consulting Engineers trained staff",
     detail:
       "Fundamentals of Net Zero and Infrastructure Integrity — international contract and integrity standards applied to our project delivery.",
   },
   {
-    name: "Zimbabwe Institute of Engineers",
-    issuer: "ZIE",
+    name: "Zimbabwe Institute of Engineers ",
+    issuer: "ZIE affiliated engineers",
     detail:
       "Professional engineering membership underpinning our in-house civil engineering capability.",
   },
   {
     name: "UNDP / Cap-Net",
-    issuer: "United Nations Development Programme",
+    issuer: "United Nations Development Programme trained staff",
     detail:
       "Sustainable development and capacity-building programmes informing our sustainable flooring practice.",
   },
   {
     name: "McKinsey Forward Programme",
-    issuer: "McKinsey & Company",
+    issuer: "McKinsey & Company trained Staff",
     detail:
       "Structured problem solving, digital and communication skills applied to client consultancy work.",
   },
   {
     name: "Project Management",
-    issuer: "PMI & Google",
+    issuer: "PMI & Google trained Staff",
     detail:
       "Formal project management training that shapes how we schedule, phase and hand over every installation.",
   },

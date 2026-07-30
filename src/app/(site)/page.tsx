@@ -48,7 +48,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative isolate flex min-h-[38rem] items-center lg:min-h-[44rem]">
         <Image
-          src="/images/products/epoxy/metallic-showroom.webp"
+          src="/images/projects/landing_hero.PNG"
           alt="Polished metallic epoxy floor in a modern commercial showroom"
           fill
           priority

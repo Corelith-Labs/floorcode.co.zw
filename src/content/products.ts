@@ -11,7 +11,7 @@ export const products: Product[] = [
     name: "Branded Mats",
     summary:
       "Custom logo entrance mats that clean, protect and put your brand underfoot.",
-    cardImage: "/images/products/mats/oasis-reception.webp",
+    cardImage: "/images/home/teecherz.webp",
     hero: {
       headline: "Custom Branded Entrance Mats That Leave a Lasting Impression",
       subheadline:
@@ -58,7 +58,7 @@ export const products: Product[] = [
           "Raised pattern scrapes mud and grit",
           "High-contrast custom branding",
         ],
-        image: "/images/products/mats/mica-hardware.webp",
+        image: "/images/home/rubber.PNG",
       },
       {
         name: "Nylon Printed Logo Mats",
@@ -287,7 +287,7 @@ export const products: Product[] = [
     name: "Epoxy Flooring",
     summary:
       "Seamless, chemical-resistant resin floors for industrial, commercial and decorative spaces.",
-    cardImage: "/images/products/epoxy/warehouse-self-levelling.webp",
+    cardImage: "/images/home/epoxy.png",
     hero: {
       headline: "Durable. Seamless. Stylish. Epoxy Flooring Built to Last",
       subheadline:
@@ -521,7 +521,7 @@ export const products: Product[] = [
     name: "Rubber Flooring",
     summary:
       "Shock-absorbing, slip-resistant floors for gyms, schools, workshops and industry.",
-    cardImage: "/images/products/rubber/gym-tile-layout.webp",
+    cardImage: "/images/home/rubber.PNG",
     hero: {
       headline: "Tough. Safe. Flexible. Rubber Flooring for Every Space",
       subheadline:
@@ -760,7 +760,7 @@ export const products: Product[] = [
     name: "Artificial Turf",
     summary:
       "Realistic synthetic grass for lawns, schools, sports grounds and commercial landscaping.",
-    cardImage: "/images/products/turf/stepping-stone-path.webp",
+    cardImage: "/images/home/turf.PNG",
     hero: {
       headline: "Lush Green Turf Without the Hassle",
       subheadline:

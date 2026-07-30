@@ -15,7 +15,7 @@ export const site = {
     "Zimbabwe's award-winning custom flooring experts. Branded entrance mats, industrial epoxy floors, rubber tiles, artificial turf and more — supplied and installed nationwide.",
   city: "Harare",
   country: "Zimbabwe",
-  addressLine: "Harare, Zimbabwe",
+  addressLine: "6667 Zimre Park, Harare, Zimbabwe",
   areaServed: [
     "Harare",
     "Chitungwiza",

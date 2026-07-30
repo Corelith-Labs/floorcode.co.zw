@@ -27,7 +27,7 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="Let's build better floors, together"
         intro="Whether you're looking for expert flooring advice, a detailed quotation or a custom design consultation — our team is ready to help."
-        image="/images/services/consult-site-manager.webp"
+        image="/images/about/contact_us.png"
         imageAlt="FloorCode site manager on a project reviewing works"
         priority
         size="sm"

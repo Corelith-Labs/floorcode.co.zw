@@ -27,6 +27,9 @@ export const downloads: Download[] = [
       "Who we are, what we deliver, our credentials and a selection of completed projects — everything you need for a tender pack or supplier registration.",
     kind: "Company Profile",
     image: "/images/about/team-portrait.webp",
+    file: "/downloads/company_profile.pdf",
+    size: "12.2 MB"
+
   },
   {
     slug: "putting-greens-catalogue",
@@ -41,12 +44,14 @@ export const downloads: Download[] = [
   },
   {
     slug: "branded-mats-catalogue",
-    title: "Branded Mats Catalogue",
+    title: "Entrance Mats",
     description:
       "All eight mat constructions, standard and custom sizes, materials, print types and colour options.",
     kind: "Catalogue",
     image: "/images/products/mats/mugg-and-bean.webp",
     relatedProduct: "branded-mats",
+    file: "/downloads/entrance_mats_cat.pdf",
+    size: "6 MB"
   },
   {
     slug: "epoxy-flooring-catalogue",
@@ -67,6 +72,8 @@ export const downloads: Download[] = [
     kind: "Catalogue",
     image: "/images/products/rubber/gym-tile-layout.webp",
     relatedProduct: "rubber-flooring",
+    file: "/downloads/rubber_flooring.pdf",
+    size: "6.0 MB",
   },
   {
     slug: "artificial-turf-catalogue",
@@ -76,6 +83,8 @@ export const downloads: Download[] = [
     kind: "Catalogue",
     image: "/images/products/turf/stepping-stone-path.webp",
     relatedProduct: "artificial-turf",
+    file: "/downloads/artificial_turf_cat.pdf",
+    size: "13.4 MB",
   },
   {
     slug: "services-catalogue",

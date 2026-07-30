@@ -8,7 +8,7 @@ import { site } from "@/content/site";
 
 export const metadata = pageMetadata({
   title: "Contact Us",
-  description: `Contact FloorCode Zimbabwe in Harare. Call ${site.phone.landline}, WhatsApp ${site.phone.mobile}, or email ${site.email.general}. Open Mon–Fri 8AM–5PM, Sat 9AM–1PM.`,
+  description: `Contact FloorCode Zimbabwe in Harare. Call ${site.phone.mobile}, WhatsApp ${site.phone.mobile}, or email ${site.email.general}. Open Mon–Fri 8AM–5PM, Sat 9AM–1PM.`,
   path: "/contact",
   image: "/images/services/consult-site-manager.webp",
 });
@@ -58,15 +58,7 @@ export default function ContactPage() {
           </Detail>
 
           <Detail title="Call Us">
-            <p>
-              <span className="block text-xs text-ink-muted">Landline</span>
-              <a
-                href={site.phone.landlineHref}
-                className="text-ink transition-colors hover:text-accent-text"
-              >
-                {site.phone.landline}
-              </a>
-            </p>
+
             <p className="mt-3">
               <span className="block text-xs text-ink-muted">
                 Mobile / WhatsApp
@@ -180,10 +172,10 @@ export default function ContactPage() {
           <p className="mt-3 text-xs text-ink-muted">
             Exact street address and pin to be confirmed — call{" "}
             <a
-              href={site.phone.landlineHref}
+              href={site.phone.mobileHref}
               className="link-accent"
             >
-              {site.phone.landline}
+              {site.phone.mobile}
             </a>{" "}
             for directions.
           </p>

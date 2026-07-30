@@ -125,7 +125,7 @@ export default async function BlogPostPage(props: PageProps<"/blog/[slug]">) {
               <div className="mt-12 border border-accent bg-accent-soft p-7">
                 <h2 className="mt-0 text-2xl text-ink">Ready to talk?</h2>
                 <p className="mt-3 text-ink-muted">
-                  Call {site.phone.landline}, email{" "}
+                  Call {site.phone.mobile}, email{" "}
                   <a
                     href={`mailto:${site.email.general}`}
                     className="link-accent"

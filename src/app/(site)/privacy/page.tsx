@@ -67,14 +67,14 @@ export default function PrivacyPage() {
             You can ask us at any time what information we hold about you, ask
             us to correct it, or ask us to delete it. Email{" "}
             <a href={`mailto:${site.email.general}`}>{site.email.general}</a> or
-            call {site.phone.landline} and we will action the request.
+            call {site.phone.mobile} and we will action the request.
           </p>
 
           <h2>Contact</h2>
           <p>
             {site.name}, {site.addressLine} ·{" "}
             <a href={`mailto:${site.email.general}`}>{site.email.general}</a> ·{" "}
-            {site.phone.landline}
+            {site.phone.mobile}
           </p>
         </div>
       </div>

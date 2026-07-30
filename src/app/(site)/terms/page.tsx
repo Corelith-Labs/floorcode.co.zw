@@ -72,7 +72,7 @@ export default function TermsPage() {
           <p>
             Questions about these terms:{" "}
             <a href={`mailto:${site.email.general}`}>{site.email.general}</a> ·{" "}
-            {site.phone.landline}
+            {site.phone.mobile}
           </p>
         </div>
       </div>

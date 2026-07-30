@@ -145,7 +145,7 @@ export async function submitEnquiry(
     }
     return {
       status: "error",
-      message: `Something went wrong sending your message. Please call ${site.phone.landline} or email ${site.email.general} and we'll pick it up straight away.`,
+      message: `Something went wrong sending your message. Please call ${site.phone.mobile} or email ${site.email.general} and we'll pick it up straight away.`,
     };
   }
   for (const f of failures) {

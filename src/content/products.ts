@@ -1320,7 +1320,7 @@ export const products: Product[] = [
     name: "Carpets & Soft Flooring",
     summary:
       "Wall-to-wall broadloom and modular carpet tiles for offices, homes and hospitality.",
-    cardImage: "/images/services/carpet-tile-install.webp",
+    cardImage: "/images/home/carpet.jfif",
     hero: {
       headline: "Warm, Quiet, Comfortable — Carpeting Done Properly",
       subheadline:
@@ -1441,7 +1441,7 @@ export const products: Product[] = [
     name: "Vinyl, Laminate & Tiling",
     summary:
       "Water-resistant vinyl, wood-effect laminate and professional ceramic tiling.",
-    cardImage: "/images/services/vinyl-plank-laying.webp",
+    cardImage: "/images/home/laminates.jfif",
     hero: {
       headline: "Hard Flooring, Precisely Fitted",
       subheadline:

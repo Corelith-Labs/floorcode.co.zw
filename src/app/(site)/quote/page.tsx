@@ -83,10 +83,10 @@ export default function QuotePage() {
               <p className="text-sm text-ink-muted">
                 In a hurry? Call{" "}
                 <a
-                  href={site.phone.landlineHref}
+                  href={site.phone.mobileHref}
                   className="link-accent"
                 >
-                  {site.phone.landline}
+                  {site.phone.mobile}
                 </a>{" "}
                 or message us directly.
               </p>

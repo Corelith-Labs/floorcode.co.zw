@@ -296,10 +296,10 @@ export default async function ProductPage(props: PageProps<"/products/[slug]">) 
                 <dt className="text-neutral-500">Call</dt>
                 <dd>
                   <a
-                    href={site.phone.landlineHref}
+                    href={site.phone.mobileHref}
                     className="text-lg text-white transition-colors hover:text-accent-text"
                   >
-                    {site.phone.landline}
+                    {site.phone.mobile}
                   </a>
                 </dd>
               </div>

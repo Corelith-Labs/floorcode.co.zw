@@ -86,20 +86,13 @@ export function Footer() {
               <li>{site.addressLine}</li>
               <li>
                 <a
-                  href={site.phone.landlineHref}
-                  className="transition-colors hover:text-white"
-                >
-                  {site.phone.landline}
-                </a>
-              </li>
-              <li>
-                <a
                   href={site.phone.mobileHref}
                   className="transition-colors hover:text-white"
                 >
                   {site.phone.mobile}
                 </a>
               </li>
+
               <li>
                 <a
                   href={`mailto:${site.email.general}`}

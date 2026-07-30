@@ -158,10 +158,10 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <a
-            href={site.phone.landlineHref}
+            href={site.phone.mobileHref}
             className="hidden text-sm text-ink-muted transition-colors hover:text-accent-text xl:block"
           >
-            {site.phone.landline}
+            {site.phone.mobile}
           </a>
           {/* Desktop only — below `lg` the fixed Call / Get a Quote bar at the
               bottom of the viewport covers this, so repeating it beside the

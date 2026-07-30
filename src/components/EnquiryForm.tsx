@@ -144,10 +144,10 @@ export function EnquiryForm({
       <p className="text-xs text-ink-muted">
         We typically respond within 2 business hours. Prefer to call?{" "}
         <a
-          href={site.phone.landlineHref}
+          href={site.phone.mobileHref}
           className="link-accent"
         >
-          {site.phone.landline}
+          {site.phone.mobile}
         </a>
       </p>
     </form>

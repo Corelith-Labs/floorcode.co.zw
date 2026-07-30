@@ -121,7 +121,7 @@ export const trustPoints = [
   },
   {
     stat: "2025",
-    label: "Best Flooring Company — Zimbabwe National Excellence Awards",
+    label: "Best Flooring Company & Best Epoxy Flooring Provider",
   },
   {
     stat: "WFCA",

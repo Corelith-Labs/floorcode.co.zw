@@ -26,8 +26,6 @@ export const site = {
     "Gweru",
   ],
   phone: {
-    landline: "08612 000 888",
-    landlineHref: "tel:08612000888",
     mobile: "+263 778 036 230",
     mobileHref: "tel:+263778036230",
     whatsapp: "263778036230",

@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { awards, certifications, memberships } from "@/content/credentials";
 import { Rule } from "./ui";
 

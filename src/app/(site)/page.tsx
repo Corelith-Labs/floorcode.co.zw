@@ -1,14 +1,14 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import Link from "next/link";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { ButtonLink, Rule, Section, SectionHeading } from "@/components/ui";
-import { CategoryCard, Testimonials, Arrow } from "@/components/blocks";
+import { CategoryCard, Arrow } from "@/components/blocks";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { MembershipStrip } from "@/components/Credentials";
 import { products } from "@/content/products";
 import { serviceLines } from "@/content/services";
 import { projects } from "@/content/projects";
-import { trustPoints, awards } from "@/content/credentials";
+import { awards } from "@/content/credentials";
 import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/seo";
 
@@ -19,24 +19,51 @@ export const metadata = pageMetadata({
   image: "/images/products/epoxy/metallic-showroom.webp",
 });
 
-const homeTestimonials = [
+/**
+ * Real installed work, in place of testimonials. The quotes supplied in the
+ * brief were written as examples rather than gathered from clients, so nothing
+ * is attributed to anyone until genuine feedback is collected.
+ */
+const clientWork = [
   {
-    quote:
-      "FloorCode delivered exactly what we needed — branded mats that speak to our brand. Professional, punctual and top quality.",
-    author: "Tariro M.",
-    role: "Operations Manager",
+    src: "/images/floorcode/mat-teecherz.webp",
+    alt: "Teecherz Home & Office branded entrance mat",
+    label: "Teecherz Home & Office",
   },
   {
-    quote:
-      "Their epoxy flooring transformed our factory space. It's clean, strong and easy to maintain. Highly recommend.",
-    author: "Patrick D.",
-    role: "Factory Owner, Harare",
+    src: "/images/products/mats/ecobank.webp",
+    alt: "Ecobank branded entrance mat at a banking hall doorway",
+    label: "Ecobank",
   },
   {
-    quote:
-      "As a retail shop, our entrance mat sees hundreds of feet daily, and it still looks great. We'll be ordering more.",
-    author: "Melissa C.",
-    role: "Store Manager",
+    src: "/images/products/mats/stanbic.webp",
+    alt: "Stanbic Bank branded entrance mats",
+    label: "Stanbic Bank",
+  },
+  {
+    src: "/images/products/mats/ppc-cement.webp",
+    alt: "PPC branded entrance mat in bold red",
+    label: "PPC",
+  },
+  {
+    src: "/images/products/mats/liquid-home.webp",
+    alt: "Liquid Home branded entrance mat",
+    label: "Liquid Home",
+  },
+  {
+    src: "/images/products/mats/zta-world-of-wonders.webp",
+    alt: "Zimbabwe Tourism Authority branded mat",
+    label: "Zimbabwe Tourism Authority",
+  },
+  {
+    src: "/images/products/mats/doves.webp",
+    alt: "Doves branded entrance mat",
+    label: "Doves",
+  },
+  {
+    src: "/images/products/mats/sam-levys-village.webp",
+    alt: "Sam Levy's Village branded entrance mat",
+    label: "Sam Levy's Village",
   },
 ];
 
@@ -48,7 +75,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative isolate flex min-h-[38rem] items-center lg:min-h-[44rem]">
         <Image
-          src="/images/projects/landing_hero.PNG"
+          src="/images/floorcode/hero-strip.webp"
           alt="Polished metallic epoxy floor in a modern commercial showroom"
           fill
           priority
@@ -90,19 +117,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Trust bar */}
-      <div className="border-b border-border bg-neutral-1000">
-        <div className="container-page grid gap-px sm:grid-cols-2 lg:grid-cols-4">
-          {trustPoints.map((point) => (
-            <div key={point.label} className="px-2 py-8 lg:px-6">
-              <p className="font-display text-4xl text-accent-text">{point.stat}</p>
-              <p className="mt-2 text-sm leading-snug text-neutral-400">
-                {point.label}
-              </p>
-            </div>
-          ))}
-        </div>
-      </div>
 
       {/* Products */}
       <Section>
@@ -223,11 +237,20 @@ export default function HomePage() {
           <div className="lg:col-span-7">
             <p className="eyebrow mb-3">Certified. Committed. Credible.</p>
             <h2 className="text-[length:var(--text-display-3)] text-white">
-              {awards[0].title} — {awards[0].year}
+              Award-winning flooring, {awards[0].year}
             </h2>
-            <p className="mt-2 text-lg text-accent-text">{awards[0].awardedBy}</p>
             <Rule className="my-6" />
-            <p className="max-w-2xl text-neutral-300">{awards[0].description}</p>
+            {/* Every award, not just the first — the list grows. */}
+            <ul className="space-y-4">
+              {awards.map((award) => (
+                <li key={award.title} className="border-l-2 border-accent pl-5">
+                  <p className="text-lg text-white">{award.title.trim()}</p>
+                  <p className="mt-1 text-sm text-accent-text">
+                    {award.awardedBy} · {award.year}
+                  </p>
+                </li>
+              ))}
+            </ul>
             <p className="mt-6 max-w-2xl text-neutral-300">
               We are a proud member of the{" "}
               <strong className="font-medium text-white">
@@ -248,16 +271,29 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* Testimonials */}
+      {/* Client work — shown instead of testimonials, see clientWork above */}
       <Section tone="muted">
         <SectionHeading
-          eyebrow="What Our Clients Say"
+          eyebrow="Our Work"
           title="Trusted by businesses across Zimbabwe"
           align="center"
         />
-        <div className="mt-12">
-          <Testimonials items={homeTestimonials} />
-        </div>
+        <ul className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          {clientWork.map((item) => (
+            <li key={item.src} className="group">
+              <div className="relative aspect-4/3 overflow-hidden bg-surface">
+                <Image
+                  src={item.src}
+                  alt={item.alt}
+                  fill
+                  sizes="(min-width: 1024px) 22vw, (min-width: 640px) 30vw, 45vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <p className="mt-2.5 text-sm text-ink-muted">{item.label}</p>
+            </li>
+          ))}
+        </ul>
       </Section>
 
       {/* Enquiry */}

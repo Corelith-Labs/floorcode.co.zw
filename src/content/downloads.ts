@@ -26,7 +26,7 @@ export const downloads: Download[] = [
     description:
       "Who we are, what we deliver, our credentials and a selection of completed projects — everything you need for a tender pack or supplier registration.",
     kind: "Company Profile",
-    image: "/images/about/team-portrait.webp",
+    image: "/images/floorcode/crew-site-survey.webp",
     file: "/downloads/company_profile.pdf",
     size: "12.2 MB"
 
@@ -48,7 +48,7 @@ export const downloads: Download[] = [
     description:
       "All eight mat constructions, standard and custom sizes, materials, print types and colour options.",
     kind: "Catalogue",
-    image: "/images/products/mats/mugg-and-bean.webp",
+    image: "/images/floorcode/mat-teecherz.webp",
     relatedProduct: "branded-mats",
     file: "/downloads/entrance_mats_cat.pdf",
     size: "6 MB"
@@ -92,7 +92,9 @@ export const downloads: Download[] = [
     description:
       "Our full ten-line service catalogue, from branded mats through to maintenance and aftercare plans.",
     kind: "Catalogue",
-    image: "/images/services/flake-broadcast-install.webp",
+    image: "/images/floorcode/crew-epoxy-polish.webp",
+    file: "/downloads/floorcode-services-catalogue.pdf",
+    size: "8 KB",
   },
 ];
 

@@ -20,7 +20,7 @@ export const serviceLines: ServiceLine[] = [
       "Anti-fatigue branded mats",
       "Bulk supply for institutions & chains",
     ],
-    image: "/images/products/mats/mugg-and-bean.webp",
+    image: "/images/products/mats/fbc-kfc-chingwa.webp",
   },
   {
     slug: "epoxy-flooring",
@@ -37,7 +37,7 @@ export const serviceLines: ServiceLine[] = [
       "Epoxy for garages, warehouses & kitchens",
       "Surface grinding & preparation",
     ],
-    image: "/images/products/epoxy/metallic-showroom.webp",
+    image: "/images/floorcode/crew-epoxy-polish.webp",
   },
   {
     slug: "rubber-flooring",
@@ -54,7 +54,7 @@ export const serviceLines: ServiceLine[] = [
       "Coloured rubber for schools & playgrounds",
       "Gym & fitness flooring",
     ],
-    image: "/images/products/rubber/gym-tile-layout.webp",
+    image: "/images/floorcode/crew-rubber-install.webp",
   },
   {
     slug: "artificial-turf",
@@ -70,7 +70,7 @@ export const serviceLines: ServiceLine[] = [
       "Commercial landscaping turf",
       "Turf for rooftops, gardens & offices",
     ],
-    image: "/images/products/turf/stepping-stone-path.webp",
+    image: "/images/floorcode/crew-site-survey.webp",
   },
   {
     slug: "putting-greens",
@@ -100,7 +100,7 @@ export const serviceLines: ServiceLine[] = [
       "Underlay installation",
       "Carpet design layouts",
     ],
-    image: "/images/services/carpet-roll-store.webp",
+    image: "/images/services/carpet-tile-install.webp",
   },
   {
     slug: "vinyl-and-pvc",
@@ -114,7 +114,7 @@ export const serviceLines: ServiceLine[] = [
       "PVC interlocking tiles",
       "Surface prep & screeding",
     ],
-    image: "/images/services/vinyl-plank-laying.webp",
+    image: "/images/services/spc-plank-cutting.webp",
   },
   {
     slug: "laminate",
@@ -128,7 +128,7 @@ export const serviceLines: ServiceLine[] = [
       "Skirting installation",
       "Scratch- & moisture-resistant options",
     ],
-    image: "/images/services/laminate-installation.webp",
+    image: "/images/floorcode/laminate-living-room.webp",
   },
   {
     slug: "tiling",
@@ -143,7 +143,7 @@ export const serviceLines: ServiceLine[] = [
       "Tile cutting & layout design",
       "Tile removal & replacement",
     ],
-    image: "/images/services/ceramic-tiling.webp",
+    image: "/images/services/tile-setting.webp",
   },
   {
     slug: "maintenance",
@@ -156,7 +156,7 @@ export const serviceLines: ServiceLine[] = [
       "Carpet deep cleaning",
       "Maintenance plans for commercial clients",
     ],
-    image: "/images/services/floor-recoating.webp",
+    image: "/images/floorcode/crew-floor-grinding.webp",
   },
 ];
 

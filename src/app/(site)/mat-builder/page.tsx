@@ -12,7 +12,7 @@ export const metadata = pageMetadata({
   description:
     "Design your own branded entrance mat online: pick the size, material, colour and shape, drop in your logo, and see the price update live. Free design tool from FloorCode Zimbabwe.",
   path: "/mat-builder",
-  image: "/images/products/mats/mugg-and-bean.webp",
+  image: "/images/floorcode/mat-teecherz.webp",
   keywords: [
     "custom mat designer Zimbabwe",
     "design your own mat",
@@ -92,7 +92,7 @@ export default function MatBuilderPage() {
         eyebrow="Mat Builder"
         title="Design your own branded mat"
         intro="Set the size, pick the material, drop in your logo — and watch the price update as you go."
-        image="/images/products/mats/mugg-and-bean.webp"
+        image="/images/floorcode/mat-teecherz.webp"
         imageAlt="Branded entrance mat with a printed logo at a commercial doorway"
         size="sm"
         priority
@@ -140,7 +140,7 @@ export default function MatBuilderPage() {
           </div>
           <div className="lg:col-span-7">
             <Image
-              src="/images/products/mats/beauty-bar-inlay.webp"
+              src="/images/floorcode/mat-teecherz.webp"
               alt="Custom branded entrance mat with an inlaid logo"
               width={1200}
               height={900}

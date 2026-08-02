@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useActionState, useId } from "react";
 import { WhatsAppLink } from "./WhatsAppLink";

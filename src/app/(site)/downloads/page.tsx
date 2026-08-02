@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { PageHero } from "@/components/PageHero";
 import { ButtonLink, Section, SectionHeading } from "@/components/ui";
 import { EnquiryForm } from "@/components/EnquiryForm";
@@ -29,8 +29,8 @@ export default function DownloadsPage() {
         eyebrow="Downloads"
         title="Company profile and product catalogues"
         intro="Everything you need for a tender pack, a specification or a boardroom presentation — free to download, no form required."
-        image="/images/services/consult-materials-range.webp"
-        imageAlt="Display of flooring material samples and rolls"
+        image="/images/floorcode/crew-epoxy-polish.webp"
+        imageAlt="FloorCode crew polishing a finished epoxy floor"
         priority
         size="sm"
         breadcrumbs={[

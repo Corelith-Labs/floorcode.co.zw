@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import Link from "next/link";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { PageHero } from "@/components/PageHero";

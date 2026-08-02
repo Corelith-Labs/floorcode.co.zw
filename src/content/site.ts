@@ -30,10 +30,12 @@ export const site = {
     mobileHref: "tel:+263778036230",
     whatsapp: "263778036230",
   },
+  // One inbox for everything. The keys are kept so callers stay expressive and
+  // the routing can be split again later without touching every page.
   email: {
-    general: "info@floorcodezim.com",
-    sales: "sales@floorcodezim.com",
-    support: "support@floorcodezim.com",
+    general: "james@floorcodezim.com",
+    sales: "james@floorcodezim.com",
+    support: "james@floorcodezim.com",
   },
   hours: [
     { days: "Monday – Friday", time: "8:00 AM – 5:00 PM" },

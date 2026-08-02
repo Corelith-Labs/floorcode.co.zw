@@ -1,4 +1,4 @@
-﻿import { PageHero } from "@/components/PageHero";
+import { PageHero } from "@/components/PageHero";
 import { Rule, Section } from "@/components/ui";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { EnquiryForm } from "@/components/EnquiryForm";
@@ -43,8 +43,8 @@ export default function QuotePage() {
         eyebrow="Get a Quote"
         title="Request a free quote"
         intro="Tell us about the space and we'll come back with the right system, a build-up and an accurate price."
-        image="/images/products/epoxy/warehouse-self-levelling.webp"
-        imageAlt="Freshly installed self-levelling epoxy floor in a warehouse"
+        image="/images/floorcode/crew-epoxy-mixing.webp"
+        imageAlt="FloorCode crew mixing epoxy resin on site"
         priority
         size="sm"
         breadcrumbs={[

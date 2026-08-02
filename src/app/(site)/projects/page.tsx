@@ -1,4 +1,4 @@
-﻿import { PageHero } from "@/components/PageHero";
+import { PageHero } from "@/components/PageHero";
 import { ButtonLink, Section, SectionHeading } from "@/components/ui";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { ProjectsExplorer } from "@/components/ProjectsExplorer";

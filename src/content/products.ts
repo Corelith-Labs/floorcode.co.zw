@@ -11,14 +11,14 @@ export const products: Product[] = [
     name: "Branded Mats",
     summary:
       "Custom logo entrance mats that clean, protect and put your brand underfoot.",
-    cardImage: "/images/home/teecherz.webp",
+    cardImage: "/images/floorcode/mat-teecherz.webp",
     hero: {
       headline: "Custom Branded Entrance Mats That Leave a Lasting Impression",
       subheadline:
         "Premium quality mats designed for heavy foot traffic, brand visibility and cleaner entrances.",
-      image: "/images/products/mats/mugg-and-bean.webp",
+      image: "/images/products/mats/ecobank.webp",
       imageAlt:
-        "Charcoal branded entrance mat with a printed logo at a restaurant doorway",
+        "Ecobank branded entrance mat inside a banking hall doorway",
     },
     overview: {
       title: "Why Choose FloorCode's Branded Mats?",
@@ -58,7 +58,7 @@ export const products: Product[] = [
           "Raised pattern scrapes mud and grit",
           "High-contrast custom branding",
         ],
-        image: "/images/home/rubber.PNG",
+        image: "/images/floorcode/crew-rubber-install.webp",
       },
       {
         name: "Nylon Printed Logo Mats",
@@ -71,7 +71,7 @@ export const products: Product[] = [
           "Absorbent and fast-drying",
           "Slip-resistant",
         ],
-        image: "/images/products/mats/totalenergies.webp",
+        image: "/images/products/mats/zta-world-of-wonders.webp",
       },
       {
         name: "HD Tufted Logo Mats",
@@ -84,7 +84,7 @@ export const products: Product[] = [
           "High visual impact",
           "Custom shapes and sizes available",
         ],
-        image: "/images/products/mats/eisobase-crest.webp",
+        image: "/images/products/mats/kutama-college.webp",
       },
       {
         name: "Printed PVC Mats",
@@ -175,14 +175,14 @@ export const products: Product[] = [
     ],
     gallery: [
       {
-        src: "/images/products/mats/smashing-beans.webp",
-        alt: "Charcoal branded mat with a full-colour coffee-brand logo",
-        caption: "Full-colour nylon print, hospitality entrance",
+        src: "/images/products/mats/fbc-kfc-chingwa.webp",
+        alt: "Branded entrance mats for FBC, KFC and Mr Chingwa laid out together",
+        caption: "Full-colour prints for FBC, KFC and Mr Chingwa",
       },
       {
-        src: "/images/products/mats/cliff-and-tony-energy.webp",
-        alt: "Branded mat with a green Africa-shaped logo on charcoal pile",
-        caption: "Corporate logo mat, energy sector",
+        src: "/images/products/mats/ppc-cement.webp",
+        alt: "Bright red PPC branded entrance mat",
+        caption: "Bold single-colour print on a heavy-duty scraper",
       },
       {
         src: "/images/products/mats/trinity-methodist-church.webp",
@@ -190,14 +190,14 @@ export const products: Product[] = [
         caption: "Crest reproduction with welcome message",
       },
       {
-        src: "/images/products/mats/suzuki-showroom-runner.webp",
-        alt: "Long branded runner mat in a motorcycle showroom",
-        caption: "Showroom runner, custom length",
+        src: "/images/products/mats/mutare-toyota.webp",
+        alt: "Three Mutare Toyota branded mats laid out on a forecourt",
+        caption: "Paired showroom mats for a motor dealership",
       },
       {
-        src: "/images/products/mats/hotel-room-number-mats.webp",
-        alt: "Fanned stack of numbered hospitality mats",
-        caption: "Numbered mats for a hospitality roll-out",
+        src: "/images/products/mats/sam-levys-village.webp",
+        alt: "Sam Levy's Village crested entrance mat on charcoal pile",
+        caption: "Crested mat for a landmark retail village",
       },
       {
         src: "/images/products/mats/manzi-water.webp",
@@ -210,8 +210,8 @@ export const products: Product[] = [
         caption: "Gold monogram, boutique hospitality",
       },
       {
-        src: "/images/products/mats/skincare-studio.webp",
-        alt: "Branded mat with a pink logo on a rubber-edged scraper base",
+        src: "/images/products/mats/sixeleven-butchery.webp",
+        alt: "SixEleven Butchery mat with a red logo and rubber edge",
         caption: "Rubber-edged scraper with brand-colour print",
       },
       {
@@ -220,35 +220,22 @@ export const products: Product[] = [
         caption: "Paired runners defining a showroom walkway",
       },
       {
-        src: "/images/products/mats/old-river-restaurant.webp",
-        alt: "Light grey branded mat with a restaurant script logo",
+        src: "/images/products/mats/doves.webp",
+        alt: "Doves branded entrance mat with a blue script logo",
         caption: "Script logo reproduction on light pile",
       },
       {
-        src: "/images/products/mats/wellesley-station.webp",
-        alt: "Dark commercial entrance mat with a subtle logo",
-        caption: "Subtle tonal branding for a corporate lobby",
+        src: "/images/products/mats/stanbic.webp",
+        alt: "Matched pair of navy Stanbic Bank entrance mats",
+        caption: "Matched pair for a banking hall entrance",
       },
       {
-        src: "/images/products/mats/husqvarna-showroom.webp",
-        alt: "Long branded mat in a machinery showroom entrance",
-        caption: "Long-format mat for a wide entrance",
+        src: "/images/products/mats/liquid-home.webp",
+        alt: "Wide Liquid Home branded mat in orange with white lettering",
+        caption: "Brand-colour print across a wide entrance mat",
       },
     ],
-    testimonials: [
-      {
-        quote:
-          "FloorCode's branded mats elevated the look of our store. Clean, durable and professional.",
-        author: "Amanda N.",
-        role: "Retail Manager, Borrowdale",
-      },
-      {
-        quote:
-          "We've worked with FloorCode on multiple locations. Their mats are always on-brand and on time.",
-        author: "Tawanda M.",
-        role: "Facilities Supervisor",
-      },
-    ],
+    testimonials: [],
     faqs: [
       {
         question: "How long does it take to make branded mats?",
@@ -287,12 +274,12 @@ export const products: Product[] = [
     name: "Epoxy Flooring",
     summary:
       "Seamless, chemical-resistant resin floors for industrial, commercial and decorative spaces.",
-    cardImage: "/images/home/epoxy.png",
+    cardImage: "/images/floorcode/crew-epoxy-polish.webp",
     hero: {
       headline: "Durable. Seamless. Stylish. Epoxy Flooring Built to Last",
       subheadline:
         "Industrial-strength epoxy floors for warehouses, commercial buildings, garages, homes and more — professionally installed by FloorCode Zimbabwe.",
-      image: "/images/products/epoxy/industrial-hall.webp",
+      image: "/images/floorcode/crew-epoxy-polish.webp",
       imageAlt: "Glossy grey epoxy floor running the length of an industrial hall",
     },
     overview: {
@@ -466,20 +453,7 @@ export const products: Product[] = [
         caption: "Residential garage refit",
       },
     ],
-    testimonials: [
-      {
-        quote:
-          "Our warehouse floor used to crack and collect dust. Now it's easy to clean, durable and professional-looking.",
-        author: "David K.",
-        role: "Logistics Manager",
-      },
-      {
-        quote:
-          "They installed a beautiful metallic floor in our salon — clients compliment it all the time.",
-        author: "Fadzi C.",
-        role: "Salon Owner",
-      },
-    ],
+    testimonials: [],
     faqs: [
       {
         question: "How long does epoxy flooring last?",
@@ -521,12 +495,12 @@ export const products: Product[] = [
     name: "Rubber Flooring",
     summary:
       "Shock-absorbing, slip-resistant floors for gyms, schools, workshops and industry.",
-    cardImage: "/images/home/rubber.PNG",
+    cardImage: "/images/floorcode/crew-rubber-install.webp",
     hero: {
       headline: "Tough. Safe. Flexible. Rubber Flooring for Every Space",
       subheadline:
         "Shock-absorbent, slip-resistant and highly durable rubber flooring — ideal for gyms, offices, play areas and industrial zones.",
-      image: "/images/products/rubber/fitness-studio.webp",
+      image: "/images/floorcode/crew-rubber-tiles-indoor.webp",
       imageAlt: "Fitness studio with dark rubber flooring and training equipment",
     },
     overview: {
@@ -708,20 +682,7 @@ export const products: Product[] = [
         caption: "Industrial sheet with a ribbed profile",
       },
     ],
-    testimonials: [
-      {
-        quote:
-          "The interlocking rubber tiles were perfect for our gym. Easy to clean and tough enough for weightlifters.",
-        author: "Tapiwa N.",
-        role: "Gym Owner, Chitungwiza",
-      },
-      {
-        quote:
-          "FloorCode's team was professional and efficient. Our play area looks great and is super safe for kids.",
-        author: "Sarah M.",
-        role: "School Administrator",
-      },
-    ],
+    testimonials: [],
     faqs: [
       {
         question: "Can rubber flooring be used outdoors?",
@@ -760,12 +721,12 @@ export const products: Product[] = [
     name: "Artificial Turf",
     summary:
       "Realistic synthetic grass for lawns, schools, sports grounds and commercial landscaping.",
-    cardImage: "/images/home/turf.PNG",
+    cardImage: "/images/floorcode/turf-edge-detail.webp",
     hero: {
       headline: "Lush Green Turf Without the Hassle",
       subheadline:
         "High-quality artificial grass for residential lawns, schools, sports grounds, commercial landscaping and event decor — installed by professionals.",
-      image: "/images/products/turf/lawn-wide.webp",
+      image: "/images/floorcode/turf-edge-detail.webp",
       imageAlt: "Wide manicured artificial lawn beside a modern home",
     },
     overview: {
@@ -909,20 +870,7 @@ export const products: Product[] = [
         caption: "Clean transition to decking",
       },
     ],
-    testimonials: [
-      {
-        quote:
-          "Our backyard has never looked better. No more muddy patches or mowing — just clean, green grass!",
-        author: "Mr. and Mrs. Chari",
-        role: "Borrowdale",
-      },
-      {
-        quote:
-          "We wanted a safe, clean play area for our preschool. FloorCode delivered beautifully.",
-        author: "Fungai M.",
-        role: "Preschool Owner",
-      },
-    ],
+    testimonials: [],
     faqs: [
       {
         question: "How long does turf last?",
@@ -996,7 +944,7 @@ export const products: Product[] = [
           "Standard sizes or custom layouts",
           "Add multiple holes or cup targets",
         ],
-        image: "/images/products/putting/office-corridor-bays.webp",
+        image: "/images/products/putting/indoor-range.webp",
       },
       {
         name: "Home Backyard Putting Green",
@@ -1020,7 +968,7 @@ export const products: Product[] = [
           "Portable or permanent",
           "Fun designs and colours available",
         ],
-        image: "/images/products/putting/rooftop-mini-course.webp",
+        image: "/images/products/putting/indoor-mini-golf.webp",
       },
       {
         name: "Indoor Recreational Turf",
@@ -1096,12 +1044,12 @@ export const products: Product[] = [
         caption: "Cup and pin detail",
       },
       {
-        src: "/images/products/putting/office-corridor-bays.webp",
+        src: "/images/products/putting/indoor-range.webp",
         alt: "Office corridor fitted with putting bays and club racks",
         caption: "Office putting bays",
       },
       {
-        src: "/images/products/putting/rooftop-mini-course.webp",
+        src: "/images/products/putting/indoor-mini-golf.webp",
         alt: "Rooftop mini-golf course with timber obstacles",
         caption: "Rooftop mini-golf installation",
       },
@@ -1121,20 +1069,7 @@ export const products: Product[] = [
         caption: "Poolside green",
       },
     ],
-    testimonials: [
-      {
-        quote:
-          "Everyone loves our putting green in the chill room. It keeps the team relaxed and the space creative.",
-        author: "Munya T.",
-        role: "Office Manager, Harare",
-      },
-      {
-        quote:
-          "The backyard putting green they installed was better than expected. My kids and I use it every day.",
-        author: "Tendai M.",
-        role: "Homeowner",
-      },
-    ],
+    testimonials: [],
     faqs: [
       {
         question: "Can you install a green indoors?",
@@ -1275,14 +1210,7 @@ export const products: Product[] = [
         caption: "Custom bath mat",
       },
     ],
-    testimonials: [
-      {
-        quote:
-          "They matched our brand colours exactly and turned it around far quicker than an import would have taken.",
-        author: "Rutendo K.",
-        role: "Interior Designer, Harare",
-      },
-    ],
+    testimonials: [],
     faqs: [
       {
         question: "How do I care for a tufted rug?",
@@ -1320,13 +1248,13 @@ export const products: Product[] = [
     name: "Carpets & Soft Flooring",
     summary:
       "Wall-to-wall broadloom and modular carpet tiles for offices, homes and hospitality.",
-    cardImage: "/images/home/carpet.jpg",
+    cardImage: "/images/floorcode/carpet-tiles-office.webp",
     hero: {
       headline: "Warm, Quiet, Comfortable — Carpeting Done Properly",
       subheadline:
         "Broadloom carpeting and modular carpet tiles supplied and fitted for office blocks, homes, conference rooms and hospitality spaces.",
-      image: "/images/services/carpet-roll-store.webp",
-      imageAlt: "Rolls of carpet stacked on a rack in a flooring showroom",
+      image: "/images/services/carpet-tile-install.webp",
+      imageAlt: "Installer fitting carpet across an open-plan office floor",
     },
     overview: {
       title: "Soft Flooring That Still Has to Work Hard",
@@ -1359,7 +1287,7 @@ export const products: Product[] = [
         description:
           "Individually replaceable tiles — swap a damaged tile instead of relaying a floor.",
         bestFor: "Offices, call centres, high-wear zones",
-        image: "/images/services/carpet-tile-install.webp",
+        image: "/images/floorcode/carpet-tiles-office.webp",
       },
       {
         name: "Underlay & Carpet Design Layouts",
@@ -1388,29 +1316,27 @@ export const products: Product[] = [
     ],
     gallery: [
       {
+        src: "/images/floorcode/carpet-tiles-office.webp",
+        alt: "Two-tone modular carpet tiles laid across an office floor",
+        caption: "Modular carpet tiles, laid in a chequered pattern",
+      },
+      {
         src: "/images/services/carpet-tile-install.webp",
-        alt: "Installer laying grey carpet tiles across an office floor",
-        caption: "Modular carpet tile installation",
+        alt: "Installer fitting grey carpet across an office floor",
+        caption: "Wall-to-wall carpet going down in an office",
       },
       {
         src: "/images/services/carpet-roll-store.webp",
         alt: "Rolls of carpet in various colours stacked on a rack",
-        caption: "Broadloom ranges in stock",
+        caption: "Broadloom ranges held in stock",
       },
       {
-        src: "/images/services/consult-materials-range.webp",
-        alt: "Display of carpet and flooring material rolls",
-        caption: "Sample selection and specification",
+        src: "/images/floorcode/crew-rubber-tiles-indoor.webp",
+        alt: "FloorCode crew setting out floor tiles in a commercial interior",
+        caption: "Our own crews set out and fit every floor",
       },
     ],
-    testimonials: [
-      {
-        quote:
-          "They re-carpeted our head office floor by floor, over weekends, without stopping a single day's work.",
-        author: "Operations Manager",
-        role: "Corporate client, Harare",
-      },
-    ],
+    testimonials: [],
     faqs: [
       {
         question: "Carpet tiles or broadloom?",
@@ -1441,13 +1367,15 @@ export const products: Product[] = [
     name: "Vinyl, Laminate & Tiling",
     summary:
       "Water-resistant vinyl, wood-effect laminate and professional ceramic tiling.",
-    cardImage: "/images/home/laminates.jpg",
+    cardImage: "/images/floorcode/laminate-living-room.webp",
     hero: {
       headline: "Hard Flooring, Precisely Fitted",
       subheadline:
         "Vinyl sheeting and planks, click-lock laminate and full tiling services for offices, retail, healthcare and homes.",
-      image: "/images/services/spc-plank-cutting.webp",
-      imageAlt: "Installer cutting a vinyl plank to length on site",
+      // The laminate room shot is only ~575px wide, so it stays on the card and
+      // type tiles; the hero needs something that holds up full-bleed.
+      image: "/images/services/vinyl-plank-laying.webp",
+      imageAlt: "Installer bedding a large stone-effect plank into position",
     },
     overview: {
       title: "Three Systems, One Standard of Fitting",
@@ -1466,35 +1394,35 @@ export const products: Product[] = [
         description:
           "Woodgrain and stone-effect sheet vinyl — continuous, hygienic and water-resistant.",
         bestFor: "Healthcare, retail, kitchens",
-        image: "/images/services/vinyl-plank-laying.webp",
+        image: "/images/services/vinyl-plank-delivery.webp",
       },
       {
         name: "Waterproof Vinyl Planks & Click-Lock PVC",
         description:
           "Rigid-core planks that click together over a level substrate — fast to fit, fully waterproof.",
         bestFor: "Offices, retail, apartments",
-        image: "/images/services/spc-plank-cutting.webp",
+        image: "/images/services/vinyl-plank-laying.webp",
       },
       {
         name: "Laminate Flooring",
         description:
           "Woodgrain laminate boards with correct underlay, expansion gaps and skirting.",
         bestFor: "Homes, offices, showrooms",
-        image: "/images/services/laminate-installation.webp",
+        image: "/images/floorcode/laminate-living-room.webp",
       },
       {
         name: "Ceramic, Porcelain & Granite Tiling",
         description:
           "Floor and wall tiling, including kitchens, bathrooms, outdoor and pool areas.",
         bestFor: "Residential, commercial, industrial",
-        image: "/images/services/ceramic-tiling.webp",
+        image: "/images/services/tile-setting.webp",
       },
       {
         name: "Timber Floor Finishing",
         description:
           "Sanding, sealing and finishing of solid hardwood and engineered wood floors.",
         bestFor: "Homes, hospitality, heritage interiors",
-        image: "/images/services/timber-floor-finishing.webp",
+        image: "/images/services/floor-recoating.webp",
       },
     ],
     applicationsTitle: "Where It Works",
@@ -1516,44 +1444,37 @@ export const products: Product[] = [
     ],
     gallery: [
       {
-        src: "/images/services/vinyl-plank-laying.webp",
-        alt: "Installer laying wood-effect vinyl planks",
-        caption: "Vinyl plank installation",
-      },
-      {
-        src: "/images/services/laminate-installation.webp",
-        alt: "Laminate boards being fitted across an office floor",
-        caption: "Laminate over acoustic underlay",
-      },
-      {
-        src: "/images/services/ceramic-tiling.webp",
-        alt: "Tiler bedding a ceramic floor tile into adhesive",
-        caption: "Ceramic floor tiling",
+        src: "/images/floorcode/laminate-living-room.webp",
+        alt: "Wide-plank wood-effect floor running through a bright living space",
+        caption: "Wood-effect flooring, wall to wall",
       },
       {
         src: "/images/services/tile-setting.webp",
-        alt: "Tiler setting out large-format tiles in a kitchen",
-        caption: "Large-format tile setting out",
+        alt: "Installer setting out large-format flooring in a fitted kitchen",
+        caption: "Setting out in a fitted kitchen",
       },
       {
-        src: "/images/services/timber-floor-finishing.webp",
-        alt: "Freshly finished timber floor with a warm sheen",
-        caption: "Timber floor finishing",
+        src: "/images/services/vinyl-plank-laying.webp",
+        alt: "Installer bedding a large stone-effect plank into position",
+        caption: "Stone-effect plank, bedded and levelled",
       },
       {
-        src: "/images/services/hardwood-nailing.webp",
-        alt: "Installer secret-nailing solid hardwood flooring",
-        caption: "Solid hardwood installation",
+        src: "/images/services/spc-plank-cutting.webp",
+        alt: "Installer cutting a rigid-core plank to length on site",
+        caption: "Rigid-core planks cut to fit on site",
+      },
+      {
+        src: "/images/services/vinyl-plank-delivery.webp",
+        alt: "Marble-effect vinyl planks being carried in for installation",
+        caption: "Marble-effect vinyl, ready to lay",
+      },
+      {
+        src: "/images/services/floor-recoating.webp",
+        alt: "Sealer being applied across a timber floor with an applicator",
+        caption: "Sealing a finished timber floor",
       },
     ],
-    testimonials: [
-      {
-        quote:
-          "The screeding was the bit everyone else wanted to skip. FloorCode insisted on it and the floor is dead flat two years on.",
-        author: "Project Manager",
-        role: "Commercial fit-out, Harare",
-      },
-    ],
+    testimonials: [],
     faqs: [
       {
         question: "Can you lay vinyl over an existing tiled floor?",

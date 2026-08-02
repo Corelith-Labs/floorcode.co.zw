@@ -37,20 +37,20 @@ const values = [
 
 const gallery = [
   {
-    src: "/images/projects/mcaz-04.webp",
-    alt: "FloorCode Zimbabwe team at a branded exhibition stand",
+    src: "/images/floorcode/crew-epoxy-mixing.webp",
+    alt: "FloorCode crew mixing epoxy resin on site in branded workwear",
   },
   {
-    src: "/images/about/team_2.png",
-    alt: "FloorCode exhibition stand with product displays and branding",
+    src: "/images/floorcode/crew-rubber-tiles-indoor.webp",
+    alt: "FloorCode crew laying interlocking rubber tiles indoors",
   },
   {
-    src: "/images/about/team.png",
-    alt: "FloorCode team member consulting with a client at an expo",
+    src: "/images/floorcode/crew-site-survey.webp",
+    alt: "FloorCode crew setting out and measuring a site before installation",
   },
   {
-    src: "/images/about/rug-display.webp",
-    alt: "Visitor at the FloorCode stand with a custom rug display",
+    src: "/images/floorcode/crew-floor-grinding.webp",
+    alt: "FloorCode crew grinding and preparing a warehouse floor",
   },
 ];
 
@@ -68,7 +68,7 @@ export default function AboutPage() {
         eyebrow="About Us"
         title="From The Mat Guys to Zimbabwe's award-winning flooring company"
         intro={`Founded in ${site.founded}. ${site.stats.projects} projects delivered. One standard, everywhere we work.`}
-        image="/images/projects/mcaz-05.png"
+        image="/images/floorcode/crew-epoxy-mixing.webp"
         imageAlt="FloorCode Zimbabwe team in branded uniform at their stand"
         priority
         breadcrumbs={[
@@ -90,7 +90,7 @@ export default function AboutPage() {
       {/* Story */}
       <Section>
         <SplitFeature
-          image="/images/about/stand-setup.png"
+          image="/images/floorcode/expo-stand.webp"
           imageAlt="FloorCode Zimbabwe stand being set up at a trade exhibition"
         >
           <p className="eyebrow mb-3">Who We Are</p>

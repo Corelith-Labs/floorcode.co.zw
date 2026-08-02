@@ -28,8 +28,8 @@ export default function ProductsPage() {
         eyebrow="Products"
         title="Every floor we make, supply and install"
         intro="Eight product lines covering commercial, industrial and residential work — each specified, supplied and installed by our own teams."
-        image="/images/products/epoxy/quartz-broadcast.webp"
-        imageAlt="Close-up of a quartz-broadcast epoxy floor surface"
+        image="/images/floorcode/crew-epoxy-polish.webp"
+        imageAlt="FloorCode crew polishing a finished epoxy floor"
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Products", href: "/products" },

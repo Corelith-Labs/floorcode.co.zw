@@ -1,4 +1,4 @@
-﻿import { PageHero } from "@/components/PageHero";
+import { PageHero } from "@/components/PageHero";
 import { Rule, Section, SectionHeading } from "@/components/ui";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { EnquiryForm } from "@/components/EnquiryForm";
@@ -27,7 +27,7 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="Let's build better floors, together"
         intro="Whether you're looking for expert flooring advice, a detailed quotation or a custom design consultation — our team is ready to help."
-        image="/images/about/contact_us.png"
+        image="/images/floorcode/crew-floor-grinding.webp"
         imageAlt="FloorCode site manager on a project reviewing works"
         priority
         size="sm"
@@ -72,10 +72,13 @@ export default function ContactPage() {
             </p>
           </Detail>
 
+          {/* One inbox handles enquiries, quotes and support — listing it three
+              times under different labels would just repeat the same address. */}
           <Detail title="Email Us">
-            <EmailRow label="General enquiries" address={site.email.general} />
-            <EmailRow label="Quotes & sales" address={site.email.sales} />
-            <EmailRow label="Client support" address={site.email.support} />
+            <EmailRow
+              label="Enquiries, quotes & support"
+              address={site.email.general}
+            />
           </Detail>
 
           <Detail title="Working Hours">

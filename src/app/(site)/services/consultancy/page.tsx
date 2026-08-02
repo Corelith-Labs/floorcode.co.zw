@@ -1,4 +1,4 @@
-﻿import { PageHero } from "@/components/PageHero";
+import { PageHero } from "@/components/PageHero";
 import { ButtonLink, Rule, Section, SectionHeading } from "@/components/ui";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { BenefitList, ProcessSteps, SplitFeature } from "@/components/blocks";
@@ -64,7 +64,7 @@ export default function ConsultancyPage() {
 
       <Section>
         <SplitFeature
-          image="/images/services/consult-sample-selection.webp"
+          image="/images/floorcode/crew-site-survey.webp"
           imageAlt="Client and consultant reviewing flooring samples together"
         >
           <p className="eyebrow mb-3">Why It Matters</p>

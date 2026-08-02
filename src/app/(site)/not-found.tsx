@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import { ButtonLink, Section } from "@/components/ui";
 import { products } from "@/content/products";
 

@@ -15,30 +15,6 @@ export const projectCategories = [
 
 export const projects: Project[] = [
   {
-    slug: "kujanga-meats",
-    title: "Kujanga Meats",
-    location: "Harare",
-    category: "Epoxy Flooring",
-    summary:
-      "410m² of food-grade epoxy flooring with an anti-slip finish across a working meat processing facility.",
-    outcome:
-      "Delivered on time with zero downtime to operations — the plant kept running throughout.",
-    images: [
-      {
-        src: "/images/projects/drew-road-01.webp",
-        alt: "Food-grade epoxy floor with an anti-slip finish in a processing facility",
-      },
-      {
-        src: "/images/projects/drew-road-02.webp",
-        alt: "Seamless resin floor running between processing lines",
-      },
-      {
-        src: "/images/projects/drew-road-preparation.webp",
-        alt: "Concrete substrate being prepared ahead of epoxy application",
-      },
-    ],
-  },
-  {
     slug: "corporate-headquarters-borrowdale",
     title: "Corporate Office Headquarters",
     location: "Borrowdale, Harare",
@@ -73,16 +49,20 @@ export const projects: Project[] = [
       "Nationwide roll-out delivered to consistent quality standards store by store.",
     images: [
       {
-        src: "/images/projects/mat-marshalls.webp",
-        alt: "Branded entrance mat installed at a retail store entrance",
+        src: "/images/floorcode/mat-teecherz.webp",
+        alt: "Teecherz Home & Office branded entrance mat at a store doorway",
       },
       {
-        src: "/images/products/mats/savemor-retail.webp",
-        alt: "Retail entrance mat with a full-colour brand logo",
+        src: "/images/products/mats/liquid-home.webp",
+        alt: "Liquid Home branded entrance mat in bold orange",
       },
       {
-        src: "/images/products/mats/mica-hardware.webp",
-        alt: "Hardware retailer entrance mat with a printed logo",
+        src: "/images/products/mats/eat-n-lick.webp",
+        alt: "Eat 'n' Lick branded entrance runner inside a retail outlet",
+      },
+      {
+        src: "/images/products/mats/sixeleven-butchery.webp",
+        alt: "SixEleven Butchery branded entrance mat",
       },
     ],
   },
@@ -165,19 +145,19 @@ export const projects: Project[] = [
       "A practical, hygienic and durable finish tailored to a healthcare environment.",
     images: [
       {
-        src: "/images/projects/mcaz-installation-01.webp",
+        src: "/images/projects/mcaz-01.webp",
         alt: "Rubber flooring installed through a medical facility corridor",
       },
       {
-        src: "/images/projects/mcaz-installation-02.webp",
+        src: "/images/projects/mcaz-02.webp",
         alt: "Hygienic rubber floor finish in a clinical setting",
       },
       {
-        src: "/images/projects/mcaz-installation-03.webp",
+        src: "/images/projects/mcaz-03.webp",
         alt: "Rubber flooring installation underway at a healthcare facility",
       },
       {
-        src: "/images/projects/mcaz-installation-04.webp",
+        src: "/images/projects/mcaz-04.webp",
         alt: "Completed rubber floor in a medical consulting area",
       },
     ],
@@ -193,28 +173,36 @@ export const projects: Project[] = [
       "Boosted branding and professionalism while delivering durable, functional flooring at every entrance.",
     images: [
       {
-        src: "/images/projects/mat-meikles.webp",
-        alt: "Hospitality branded entrance mat installation",
+        src: "/images/products/mats/fbc-kfc-chingwa.webp",
+        alt: "FBC, KFC and Mr Chingwa branded entrance mats ready for delivery",
       },
       {
-        src: "/images/projects/mat-blue-bottle.webp",
-        alt: "Corporate branded entrance mat with a full-colour logo",
+        src: "/images/products/mats/ecobank.webp",
+        alt: "Ecobank branded entrance mat at a banking hall doorway",
       },
       {
-        src: "/images/projects/mat-healthcare.webp",
-        alt: "Healthcare facility branded entrance mat",
+        src: "/images/products/mats/stanbic.webp",
+        alt: "Pair of Stanbic Bank branded entrance mats",
       },
       {
-        src: "/images/projects/mat-environmental.webp",
-        alt: "Institutional branded entrance mat with an emblem",
+        src: "/images/products/mats/zta-world-of-wonders.webp",
+        alt: "Zimbabwe Tourism Authority 'A World of Wonders' branded mat",
       },
       {
-        src: "/images/products/mats/trinity-methodist-church.webp",
-        alt: "Church entrance mat with a tufted crest and welcome message",
+        src: "/images/products/mats/kutama-college.webp",
+        alt: "St Francis Xavier's Kutama College crested entrance mat",
       },
       {
-        src: "/images/products/mats/eisobase-crest.webp",
-        alt: "Branded mat reproducing a detailed gold company crest",
+        src: "/images/products/mats/sam-levys-village.webp",
+        alt: "Sam Levy's Village branded entrance mat",
+      },
+      {
+        src: "/images/products/mats/doves.webp",
+        alt: "Doves branded entrance mat",
+      },
+      {
+        src: "/images/products/mats/ppc-cement.webp",
+        alt: "PPC branded entrance mat in bold red",
       },
     ],
   },

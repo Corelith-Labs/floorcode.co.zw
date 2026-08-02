@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { PageHero } from "@/components/PageHero";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { ButtonLink, Rule, Section, SectionHeading } from "@/components/ui";
@@ -29,8 +29,8 @@ export default function ServicesPage() {
         eyebrow="Services"
         title="Ten service lines. One standard of delivery."
         intro="From a single branded mat to a full industrial resin floor — specified, supplied, installed and maintained by FloorCode Zimbabwe."
-        image="/images/services/flake-broadcast-install.webp"
-        imageAlt="Installer broadcasting decorative flakes into a resin floor"
+        image="/images/floorcode/crew-floor-grinding.webp"
+        imageAlt="FloorCode crew grinding and preparing a warehouse floor"
         priority
         breadcrumbs={[
           { label: "Home", href: "/" },

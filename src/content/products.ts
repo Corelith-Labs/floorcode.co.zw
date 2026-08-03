@@ -1248,13 +1248,13 @@ export const products: Product[] = [
     name: "Carpets & Soft Flooring",
     summary:
       "Wall-to-wall broadloom and modular carpet tiles for offices, homes and hospitality.",
-    cardImage: "/images/floorcode/carpet-tiles-office.webp",
+    cardImage: "/images/stock/carpet-tiles-chevron-office.webp",
     hero: {
       headline: "Warm, Quiet, Comfortable — Carpeting Done Properly",
       subheadline:
         "Broadloom carpeting and modular carpet tiles supplied and fitted for office blocks, homes, conference rooms and hospitality spaces.",
-      image: "/images/services/carpet-tile-install.webp",
-      imageAlt: "Installer fitting carpet across an open-plan office floor",
+      image: "/images/stock/carpet-tiles-chevron-office.webp",
+      imageAlt: "Chevron-patterned carpet tiles running through a modern office",
     },
     overview: {
       title: "Soft Flooring That Still Has to Work Hard",
@@ -1273,21 +1273,21 @@ export const products: Product[] = [
         description:
           "Continuous carpet across the full floor area for a seamless, warm finish.",
         bestFor: "Offices, homes, conference rooms",
-        image: "/images/services/carpet-roll-store.webp",
+        image: "/images/stock/carpet-broadloom-detail.webp",
       },
       {
         name: "Heavy-Duty Office Carpets",
         description:
           "Contract-grade constructions rated for sustained commercial foot traffic.",
         bestFor: "Corporate floors, open-plan offices",
-        image: "/images/services/carpet-tile-install.webp",
+        image: "/images/stock/carpet-boardroom-blue.webp",
       },
       {
         name: "Modular Carpet Tiles",
         description:
           "Individually replaceable tiles — swap a damaged tile instead of relaying a floor.",
         bestFor: "Offices, call centres, high-wear zones",
-        image: "/images/floorcode/carpet-tiles-office.webp",
+        image: "/images/stock/carpet-tiles-corridor.webp",
       },
       {
         name: "Underlay & Carpet Design Layouts",
@@ -1316,19 +1316,19 @@ export const products: Product[] = [
     ],
     gallery: [
       {
-        src: "/images/floorcode/carpet-tiles-office.webp",
-        alt: "Two-tone modular carpet tiles laid across an office floor",
-        caption: "Modular carpet tiles, laid in a chequered pattern",
+        src: "/images/stock/carpet-tiles-chevron-office.webp",
+        alt: "Chevron-patterned carpet tiles through an open-plan office",
+        caption: "Modular carpet tiles, laid to a chevron pattern",
       },
       {
-        src: "/images/services/carpet-tile-install.webp",
-        alt: "Installer fitting grey carpet across an office floor",
-        caption: "Wall-to-wall carpet going down in an office",
+        src: "/images/stock/carpet-tiles-corridor.webp",
+        alt: "Patterned carpet tiles running the length of an office corridor",
+        caption: "Corridor run in modular tile",
       },
       {
-        src: "/images/services/carpet-roll-store.webp",
-        alt: "Rolls of carpet in various colours stacked on a rack",
-        caption: "Broadloom ranges held in stock",
+        src: "/images/stock/carpet-boardroom-blue.webp",
+        alt: "Blue carpet tiles in a fitted boardroom",
+        caption: "Colour matched to the client's brand",
       },
       {
         src: "/images/floorcode/crew-rubber-tiles-indoor.webp",
@@ -1367,15 +1367,15 @@ export const products: Product[] = [
     name: "Vinyl, Laminate & Tiling",
     summary:
       "Water-resistant vinyl, wood-effect laminate and professional ceramic tiling.",
-    cardImage: "/images/floorcode/laminate-living-room.webp",
+    cardImage: "/images/stock/laminate-living-light.webp",
     hero: {
       headline: "Hard Flooring, Precisely Fitted",
       subheadline:
         "Vinyl sheeting and planks, click-lock laminate and full tiling services for offices, retail, healthcare and homes.",
       // The laminate room shot is only ~575px wide, so it stays on the card and
       // type tiles; the hero needs something that holds up full-bleed.
-      image: "/images/services/vinyl-plank-laying.webp",
-      imageAlt: "Installer bedding a large stone-effect plank into position",
+      image: "/images/stock/laminate-living-light.webp",
+      imageAlt: "Light wood-effect flooring running through a bright interior",
     },
     overview: {
       title: "Three Systems, One Standard of Fitting",
@@ -1394,28 +1394,28 @@ export const products: Product[] = [
         description:
           "Woodgrain and stone-effect sheet vinyl — continuous, hygienic and water-resistant.",
         bestFor: "Healthcare, retail, kitchens",
-        image: "/images/services/vinyl-plank-delivery.webp",
+        image: "/images/stock/vinyl-stone-effect.webp",
       },
       {
         name: "Waterproof Vinyl Planks & Click-Lock PVC",
         description:
           "Rigid-core planks that click together over a level substrate — fast to fit, fully waterproof.",
         bestFor: "Offices, retail, apartments",
-        image: "/images/services/vinyl-plank-laying.webp",
+        image: "/images/stock/vinyl-grey-woodgrain.webp",
       },
       {
         name: "Laminate Flooring",
         description:
           "Woodgrain laminate boards with correct underlay, expansion gaps and skirting.",
         bestFor: "Homes, offices, showrooms",
-        image: "/images/floorcode/laminate-living-room.webp",
+        image: "/images/stock/laminate-room-dark.webp",
       },
       {
         name: "Ceramic, Porcelain & Granite Tiling",
         description:
           "Floor and wall tiling, including kitchens, bathrooms, outdoor and pool areas.",
         bestFor: "Residential, commercial, industrial",
-        image: "/images/services/tile-setting.webp",
+        image: "/images/stock/tiling-hexagon-floor.webp",
       },
       {
         name: "Timber Floor Finishing",
@@ -1444,34 +1444,34 @@ export const products: Product[] = [
     ],
     gallery: [
       {
-        src: "/images/floorcode/laminate-living-room.webp",
-        alt: "Wide-plank wood-effect floor running through a bright living space",
+        src: "/images/stock/laminate-living-light.webp",
+        alt: "Light wood-effect flooring in a bright living space",
         caption: "Wood-effect flooring, wall to wall",
       },
       {
-        src: "/images/services/tile-setting.webp",
-        alt: "Installer setting out large-format flooring in a fitted kitchen",
-        caption: "Setting out in a fitted kitchen",
+        src: "/images/stock/tiling-adhesive-comb.webp",
+        alt: "Tiler bedding a large-format tile into combed adhesive",
+        caption: "Large-format tile bedded into combed adhesive",
       },
       {
-        src: "/images/services/vinyl-plank-laying.webp",
-        alt: "Installer bedding a large stone-effect plank into position",
-        caption: "Stone-effect plank, bedded and levelled",
+        src: "/images/stock/tiling-levelling-clips.webp",
+        alt: "Levelling clips set between freshly laid floor tiles",
+        caption: "Levelling clips hold the tiles flush while they set",
       },
       {
-        src: "/images/services/spc-plank-cutting.webp",
-        alt: "Installer cutting a rigid-core plank to length on site",
+        src: "/images/stock/vinyl-plank-install.webp",
+        alt: "Vinyl planks and tools laid out during an installation",
         caption: "Rigid-core planks cut to fit on site",
       },
       {
-        src: "/images/services/vinyl-plank-delivery.webp",
-        alt: "Marble-effect vinyl planks being carried in for installation",
-        caption: "Marble-effect vinyl, ready to lay",
+        src: "/images/stock/vinyl-stone-effect.webp",
+        alt: "Stone-effect vinyl sheet flooring",
+        caption: "Stone-effect vinyl, laid seamless",
       },
       {
-        src: "/images/services/floor-recoating.webp",
-        alt: "Sealer being applied across a timber floor with an applicator",
-        caption: "Sealing a finished timber floor",
+        src: "/images/stock/tiling-worker-polished.webp",
+        alt: "Tiler standing on a finished polished stone floor",
+        caption: "Polished stone, handed over",
       },
     ],
     testimonials: [],

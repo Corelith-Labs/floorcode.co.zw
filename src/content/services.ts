@@ -100,7 +100,7 @@ export const serviceLines: ServiceLine[] = [
       "Underlay installation",
       "Carpet design layouts",
     ],
-    image: "/images/services/carpet-tile-install.webp",
+    image: "/images/stock/carpet-tiles-chevron-office.webp",
   },
   {
     slug: "vinyl-and-pvc",
@@ -114,7 +114,7 @@ export const serviceLines: ServiceLine[] = [
       "PVC interlocking tiles",
       "Surface prep & screeding",
     ],
-    image: "/images/services/spc-plank-cutting.webp",
+    image: "/images/stock/vinyl-grey-woodgrain.webp",
   },
   {
     slug: "laminate",
@@ -128,7 +128,7 @@ export const serviceLines: ServiceLine[] = [
       "Skirting installation",
       "Scratch- & moisture-resistant options",
     ],
-    image: "/images/floorcode/laminate-living-room.webp",
+    image: "/images/stock/laminate-room-dark.webp",
   },
   {
     slug: "tiling",
@@ -143,7 +143,7 @@ export const serviceLines: ServiceLine[] = [
       "Tile cutting & layout design",
       "Tile removal & replacement",
     ],
-    image: "/images/services/tile-setting.webp",
+    image: "/images/stock/tiling-adhesive-comb.webp",
   },
   {
     slug: "maintenance",

@@ -20,7 +20,7 @@ export const serviceLines: ServiceLine[] = [
       "Anti-fatigue branded mats",
       "Bulk supply for institutions & chains",
     ],
-    image: "/images/products/mats/fbc-kfc-chingwa.webp",
+    image: "/images/projects/mat-mashonaland-holdings.webp",
   },
   {
     slug: "epoxy-flooring",

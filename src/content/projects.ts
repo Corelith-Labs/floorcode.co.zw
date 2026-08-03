@@ -4,40 +4,7 @@ import type { Project } from "./types";
  * From ABOUT US/project records/Our Project Records.docx, illustrated with
  * FloorCode's own installation photography.
  */
-export const projectCategories = [
-  "All",
-  "Epoxy Flooring",
-  "Branded Mats",
-  "Rubber Flooring",
-  "Carpets",
-  "Artificial Turf",
-] as const;
-
 export const projects: Project[] = [
-  {
-    slug: "corporate-headquarters-borrowdale",
-    title: "Corporate Office Headquarters",
-    location: "Borrowdale, Harare",
-    category: "Carpets",
-    summary:
-      "Custom logo entrance mats, epoxy reception floors and wall-to-wall carpeting across a corporate head office.",
-    outcome:
-      "Enhanced branding and aesthetics throughout the building's highest-traffic areas.",
-    images: [
-      {
-        src: "/images/projects/borrowdale-01.webp",
-        alt: "Reception floor finished in seamless resin at a corporate head office",
-      },
-      {
-        src: "/images/projects/borrowdale-02.webp",
-        alt: "Corporate interior with new flooring throughout",
-      },
-      {
-        src: "/images/projects/borrowdale-application.webp",
-        alt: "Floor finish being applied in a corporate reception area",
-      },
-    ],
-  },
   {
     slug: "retail-chain-nationwide",
     title: "Retail Chain Stores",
@@ -107,26 +74,6 @@ export const projects: Project[] = [
       {
         src: "/images/products/epoxy/industrial-hall.webp",
         alt: "Industrial hall with a seamless high-build floor coating",
-      },
-      {
-        src: "/images/projects/epoxy-process-board.webp",
-        alt: "Sample board showing the epoxy build-up and finish options",
-      },
-    ],
-  },
-  {
-    slug: "beira-mozambique",
-    title: "Regional Project — Commercial Facility",
-    location: "Beira, Mozambique",
-    category: "Epoxy Flooring",
-    summary:
-      "A custom heavy-duty epoxy flooring solution for a commercial facility across the border.",
-    outcome:
-      "Demonstrated FloorCode Zimbabwe's ability to deliver to the same standard beyond our borders.",
-    images: [
-      {
-        src: "/images/products/epoxy/warehouse-white.webp",
-        alt: "Heavy-duty epoxy floor in a commercial warehouse facility",
       },
       {
         src: "/images/products/epoxy/line-marked-walkway.webp",
@@ -204,8 +151,33 @@ export const projects: Project[] = [
         src: "/images/products/mats/ppc-cement.webp",
         alt: "PPC branded entrance mat in bold red",
       },
+      {
+        src: "/images/projects/mat-parks-wildlife.webp",
+        alt: "Zimbabwe Parks & Wildlife and Lake Kariba Fisheries Research Institute mats",
+      },
+      {
+        src: "/images/projects/mat-mashonaland-holdings.webp",
+        alt: "Set of Mashonaland Holdings Limited branded entrance mats",
+      },
+      {
+        src: "/images/projects/mat-melfort-mall.webp",
+        alt: "Melfort Mall & Golf branded entrance mat",
+      },
+      {
+        src: "/images/projects/mat-salutem.webp",
+        alt: "Salutem branded entrance mat at a healthcare entrance",
+      },
     ],
   },
 ];
 
 export const projectsBySlug = new Map(projects.map((p) => [p.slug, p]));
+
+/**
+ * Filter options, derived from the projects themselves so a category can never
+ * be offered with nothing behind it.
+ */
+export const projectCategories = [
+  "All",
+  ...Array.from(new Set(projects.map((p) => p.category))).sort(),
+];

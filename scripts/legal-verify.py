@@ -2,9 +2,13 @@
 """
 Checks that src/content/legal.ts still says exactly what the client's .docx says.
 
-Compares the two word-for-word after collapsing whitespace, and reports every
-difference. A clean run means the only changes between source and site are
-whitespace and markup.
+Compares the two as ORDERED SEQUENCES after collapsing whitespace, and reports
+every difference. A clean run means the only changes between source and site
+are whitespace and markup.
+
+Order matters and is checked: clause order carries legal meaning, and a set
+comparison would pass a reordered document, and would miss the deletion of one
+of two identical lines.
 
 Two differences are expected and are listed explicitly rather than hidden:
   - clause 2 of the Terms, whose [INSERT ...] placeholders render from config
@@ -13,7 +17,7 @@ Two differences are expected and are listed explicitly rather than hidden:
 Usage:  python3 scripts/legal-verify.py
 Exits non-zero if the wording has drifted.
 """
-import json, pathlib, re, subprocess, sys, zipfile
+import difflib, json, pathlib, re, subprocess, sys, zipfile
 from xml.etree import ElementTree as ET
 
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
@@ -34,7 +38,12 @@ EXPECTED_OMISSIONS = {
     "Branch: Avondale",
     "Currency: USD",
 }
+# Matches a labelled account line in the source document, whatever follows.
 ACCOUNT_NUMBER = re.compile(r"Account Number:\s*\S+")
+# What must never reach a tracked file: the label followed by actual digits.
+# Deliberately narrower than the above so that these scripts, which name the
+# label in their own source and comments, do not flag themselves.
+TRACKED_ACCOUNT_NUMBER = re.compile(r"Account Number:\s*[0-9][0-9 -]{4,}")
 
 
 def docx_words(path):
@@ -85,36 +94,42 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
-def check(name, docx, var):
-    src = [norm(x) for x in docx_words(ROOT / 'docs' / 'client' / docx)]
-    site = [norm(x) for x in ts_lines(var)]
-    site_set = set(site)
+def is_rendered_from_config(line):
+    """True for source text the site deliberately renders from config."""
+    return line in EXPECTED_OMISSIONS or bool(ACCOUNT_NUMBER.fullmatch(line))
 
-    missing = [l for l in src if l not in site_set]
-    unexpected = [
-        l for l in missing
-        if l not in EXPECTED_OMISSIONS and not ACCOUNT_NUMBER.fullmatch(l)
+
+def check(name, docx, var):
+    source_all = [norm(x) for x in docx_words(ROOT / 'docs' / 'client' / docx)]
+    site = [norm(x) for x in ts_lines(var)]
+
+    # Drop the config-rendered lines from the source sequence. What is left must
+    # match the site exactly, in order — same lines, same number of times, same
+    # sequence.
+    source = [l for l in source_all if not is_rendered_from_config(l)]
+    by_config = len(source_all) - len(source)
+
+    diff = [
+        l for l in difflib.unified_diff(
+            source, site, fromfile='docx', tofile='site', lineterm='', n=0
+        )
+        if not l.startswith(('---', '+++', '@@'))
     ]
-    added = [l for l in site if l not in set(src)]
 
     print(f"\n{name}")
-    print(f"  source lines:   {len(src)}")
+    print(f"  source lines:   {len(source_all)}")
     print(f"  rendered lines: {len(site)}")
-    by_config = len(missing) - len(unexpected)
     print(f"  rendered from config instead of literal text: {by_config}")
 
-    ok = True
-    if unexpected:
-        ok = False
-        print(f"  MISSING from the site ({len(unexpected)}):")
-        for l in unexpected: print(f"    - {l}")
-    if added:
-        ok = False
-        print(f"  NOT IN the source ({len(added)}):")
-        for l in added: print(f"    + {l}")
-    if ok:
-        print("  OK - wording matches; differences are whitespace and markup only")
-    return ok
+    if diff:
+        print(f"  WORDING HAS DRIFTED ({len(diff)} differing lines):")
+        print("    - source only, + site only; order is significant")
+        for l in diff:
+            print(f"    {l}")
+        return False
+
+    print("  OK - same lines in the same order; differences are whitespace and markup only")
+    return True
 
 
 def no_account_numbers_tracked():
@@ -129,12 +144,13 @@ def no_account_numbers_tracked():
             text = p.read_text(errors='ignore')
         except OSError:
             continue
-        for m in ACCOUNT_NUMBER.finditer(text):
-            if not m.group(0).rstrip().endswith(':'):
-                hits.append(f"{f}: {m.group(0)}")
+        for m in TRACKED_ACCOUNT_NUMBER.finditer(text):
+            # Report the file and the label only — never the number itself.
+            hits.append(f"{f}:{text[:m.start()].count(chr(10)) + 1}")
     print("\nTracked-file scan for account numbers")
     if hits:
-        for h in hits: print(f"  FOUND {h}")
+        print("  FOUND an account number in a tracked file:")
+        for h in hits: print(f"    {h}")
         return False
     print("  OK - none found")
     return True

@@ -12,7 +12,7 @@ reaches a tracked file — see src/lib/legal-config.ts.
 
 Verify a generated file against its source with scripts/legal-verify.py.
 """
-import zipfile, re, json, pathlib
+import sys, zipfile, re, json, pathlib
 from xml.etree import ElementTree as ET
 
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
@@ -48,8 +48,38 @@ def paras(path):
 H2=re.compile(r'^\d+\.\s+\S')
 H3=re.compile(r'^\d+\.\d+\s+\S')
 
+class SlotError(Exception):
+    """A configured slot no longer matches the source document."""
+
+
+def check_slots(path, ps, slots):
+    """
+    Every slot marker must appear exactly once.
+
+    If the client revises a document and renames a heading, a slot silently
+    stops matching and the literal text underneath it is emitted instead. For
+    the banking slot that means writing a live account number into a tracked
+    file, so this aborts before anything is written rather than leaving the
+    verifier to catch it later — and the verifier only runs if somebody runs it.
+    """
+    heads = [t.split('\n')[0] for t, _ in ps]
+    for marker, slot in slots.items():
+        n = heads.count(marker)
+        if n != 1:
+            raise SlotError(
+                f"{pathlib.Path(path).name}: expected exactly one line matching the "
+                f"{slot['name']!r} slot, found {n}.\n"
+                f"  marker: {marker!r}\n"
+                f"  The document has changed. Update the slot marker in this script "
+                f"and re-check what the slot now covers BEFORE re-running -- the "
+                f"banking slot holds a live account number that must not be written "
+                f"into src/content/legal.ts."
+            )
+
+
 def build(path, slots):
     ps=paras(path)
+    check_slots(path, ps, slots)
     title=ps[0][0]
     meta=[l.strip() for l in ps[1][0].split('\n') if l.strip()]
     blocks=[]; cur=None; skip=0
@@ -68,11 +98,15 @@ def build(path, slots):
         else: blocks.append({'p':t})
     return {'title':title,'meta':meta,'blocks':blocks}
 
-terms=build(BASE+'TERMS AND CONDITIONS.docx', {
-  'Legal Name: Code Oho Africa Corporation (Private) Limited': {'name':'companyInfo'},
-  'FloorCode Zimbabwe Banking Details': {'name':'bankingDetails','skip':1},
-})
-privacy=build(BASE+'PRIVACY POLICY.docx', {})
+try:
+    terms=build(BASE+'TERMS AND CONDITIONS.docx', {
+      'Legal Name: Code Oho Africa Corporation (Private) Limited': {'name':'companyInfo'},
+      'FloorCode Zimbabwe Banking Details': {'name':'bankingDetails','skip':1},
+    })
+    privacy=build(BASE+'PRIVACY POLICY.docx', {})
+except SlotError as error:
+    print(f"legal:sync aborted.\n\n{error}", file=sys.stderr)
+    raise SystemExit(1)
 
 def ts(v, ind=2):
     sp=' '*ind
@@ -119,6 +153,13 @@ for slug,doc,var in (('privacy',privacy,'privacyPolicy'),('terms',terms,'termsAn
     doc={'slug':slug, **doc}
     out+=f'export const {var}: LegalDoc = {ts(doc,0)};\n\n'
 out+='export const legalDocs = [privacyPolicy, termsAndConditions] as const;\n'
+ACCOUNT_NUMBER = re.compile(r"Account Number:\s*[0-9][0-9 -]{4,}")
+if ACCOUNT_NUMBER.search(out):
+    raise SlotError(
+        "Refusing to write src/content/legal.ts: the generated output contains an "
+        "account number. A slot marker has probably drifted -- see check_slots."
+    )
+
 OUT.write_text(out)
 print("privacy blocks:",len(privacy['blocks']),"terms blocks:",len(terms['blocks']))
 print("slots:",[b for d in (privacy,terms) for b in d['blocks'] if 'slot' in b])

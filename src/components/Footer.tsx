@@ -83,30 +83,22 @@ export function Footer() {
           <div className="lg:col-span-3">
             <FooterHeading>Contact</FooterHeading>
             <ul className="space-y-3 text-sm text-neutral-400">
+              <li className="text-neutral-300">{site.entityLine}</li>
               <li>{site.addressLine}</li>
-              <li>
-                <a
-                  href={site.phone.mobileHref}
-                  className="transition-colors hover:text-white"
-                >
-                  {site.phone.mobile}
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href={`mailto:${site.email.general}`}
-                  className="transition-colors hover:text-white"
-                >
-                  {site.email.general}
-                </a>
-              </li>
               <li>
                 <a
                   href={`mailto:${site.email.sales}`}
                   className="transition-colors hover:text-white"
                 >
                   {site.email.sales}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={site.phone.mobileHref}
+                  className="transition-colors hover:text-white"
+                >
+                  {site.phone.mobile}
                 </a>
               </li>
             </ul>
@@ -152,7 +144,8 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col gap-4 border-t border-neutral-800 pt-6 text-xs text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {site.name}. All rights reserved.
+            © {new Date().getFullYear()} {site.entityLine}. All rights
+            reserved.
           </p>
           <p className="tagline text-[0.6rem] text-neutral-400">
             {site.tagline}
@@ -162,7 +155,7 @@ export function Footer() {
               Privacy Policy
             </Link>
             <Link href="/terms" className="transition-colors hover:text-white">
-              Terms of Use
+              Terms and Conditions
             </Link>
           </div>
         </div>

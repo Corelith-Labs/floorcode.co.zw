@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "legal:sync": "python3 scripts/legal-sync.py"
   },
   "dependencies": {
     "lucide-react": "^1.27.0",

@@ -50,7 +50,7 @@ export default function ContactPage() {
       <Section>
         <div className="grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-4">
           <Detail title="Our Office">
-            <p className="text-ink">{site.name}</p>
+            <p className="text-ink">{site.entityLine}</p>
             <p className="text-ink-muted">{site.addressLine}</p>
             <p className="mt-2 text-sm text-ink-muted">
               Serving clients across the nation

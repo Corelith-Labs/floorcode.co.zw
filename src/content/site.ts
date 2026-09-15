@@ -7,7 +7,11 @@ export const site = {
   name: "FloorCode Zimbabwe",
   shortName: "FloorCode",
   tagline: "Quality, Precision Underfoot",
-  legalName: "FloorCode Zimbabwe",
+  /** Registered name, as stated in the client's Terms and Conditions. */
+  legalName: "Code Oho Africa Corporation (Private) Limited",
+  tradingName: "Floorcode Zimbabwe",
+  /** Trading entity line shown in the footer and on contact surfaces. */
+  entityLine: "Code Oho Africa Corporation t/a Floorcode Zimbabwe",
   founded: 2019,
   formerName: "The Mat Guys",
   url: "https://www.floorcodezim.com",
@@ -15,7 +19,7 @@ export const site = {
     "Zimbabwe's award-winning custom flooring experts. Branded entrance mats, industrial epoxy floors, rubber tiles, artificial turf and more — supplied and installed nationwide.",
   city: "Harare",
   country: "Zimbabwe",
-  addressLine: "6667 Zimre Park, Harare, Zimbabwe",
+  addressLine: "6667 Doma Road, Zimre Park",
   areaServed: [
     "Harare",
     "Chitungwiza",
@@ -33,9 +37,9 @@ export const site = {
   // One inbox for everything. The keys are kept so callers stay expressive and
   // the routing can be split again later without touching every page.
   email: {
-    general: "james@floorcodezim.com",
-    sales: "james@floorcodezim.com",
-    support: "james@floorcodezim.com",
+    general: "sales@floorcodezim.com",
+    sales: "sales@floorcodezim.com",
+    support: "sales@floorcodezim.com",
   },
   hours: [
     { days: "Monday – Friday", time: "8:00 AM – 5:00 PM" },
